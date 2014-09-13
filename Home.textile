@@ -5,5 +5,5 @@ Welcome to the *misFinder* wiki!
 * v0.4.03.01
 Sep 12, 2014
 	(1) Updated reads alignment algorithm to two stages: i) align reads uniquely; ii) align reads in repeat regions, and select one randomly;
-	(2) Updated the mis-assemblies identification algorithm;
+	(2) Updated the mis-assembly identification algorithm;
 	(3) Fixed some bugs.
