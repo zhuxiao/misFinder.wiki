@@ -2,6 +2,13 @@ Welcome to the *misFinder* wiki!
 
 *Release Notes:*
 
+* v0.4.05.01
+May 31, 2015
+	(1) Updated the identification method for misjoins using multiple aligned reads;
+	(2) Used a read buffer to speed up the computation while loading reads data;
+	(3) Multi-threads to identify assembly errors and correct assemblies due to structural variations;
+	(4) Updated reads alignment using multiple threads.
+
 * v0.4.03.01
 Sep 12, 2014
 	(1) Updated reads alignment algorithm to two stages: i) align reads uniquely; ii) align reads in repeat regions, and select one randomly;
