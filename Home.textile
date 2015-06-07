@@ -2,6 +2,11 @@ Welcome to the *misFinder* wiki!
 
 *Release Notes:*
 
+* v0.4.05.02
+Jun 7, 2015
+	(1) Fixed a bug when aligning paired-end reads;
+	(2) Output the configured information at the beginning of identification.
+
 * v0.4.05.01
 May 31, 2015
 	(1) Updated the identification method for misjoins using multiple aligned reads;
