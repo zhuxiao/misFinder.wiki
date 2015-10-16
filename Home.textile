@@ -2,6 +2,17 @@ Welcome to the *misFinder* wiki!
 
 *Release Notes:*
 
+* v0.4.05.04
+Oct 15, 2015
+	(1) Added '-sc' option for single-cell reads to call errors according to the standard deviation of coverage depth;
+	(2) Optimized the conditions for calling errors especially for human chr14.
+
+* v0.4.05.03
+Sep 14, 2015
+	(1) Added discordant ratio for calling errors;
+	(2) Optimized the conditions for calling errors;
+	(3) Fixed a bug for estimating insert size and standard deviation;
+
 * v0.4.05.02
 Jun 7, 2015
 	(1) Fixed a bug when aligning paired-end reads;
