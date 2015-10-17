@@ -2,7 +2,7 @@ Welcome to the *misFinder* wiki!
 
 *Release Notes:*
 
-v0.4.05.05
+* v0.4.05.05
 Oct 17, 2015
 	(1) Fixed a bug that might ignore indels when computing gap size for some mismatched regions in inner parts of alignment;
 	(2) Fixed a bug that might ignore indels caused by some mistakes when computing gap size in gap regions of scaffolds in inner parts of alignment.
